@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.list {
+  padding: 30px;
+}
+.btn {
+  background-color: transparent;
+  border: 0px transparent;
+  font-size: 30px;
+}
+.button-active {
+  border: 5px #0284c7 solid;
+  padding: 15px;
+  color: #0284c7;
+  border-radius: 20px;
+  background-color: transparent;
+  font-size: 30px;
+}
